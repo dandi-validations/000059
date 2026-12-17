@@ -1,0 +1,82 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-17 13:35:28,598 [    INFO] Validating 50 files
+2026-12-17 13:35:38,040 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:35:38,471 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:35:38,533 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:35:38,852 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:35:38,963 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:35:39,143 [    INFO] [1/50] sub-MS10/sub-MS10_ses-Peter-MS10-170314-163038_behavior+ecephys.nwb: OK
+2026-12-17 13:35:39,161 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:35:39,240 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:35:39,295 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:35:39,866 [    INFO] [2/50] sub-MS10/sub-MS10_ses-Peter-MS10-170323-173246_behavior+ecephys.nwb: OK
+2026-12-17 13:35:39,877 [    INFO] [3/50] sub-MS10/sub-MS10_ses-Peter-MS10-170311-180956-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:35:39,910 [    INFO] [4/50] sub-MS10/sub-MS10_ses-Peter-MS10-170321-164406-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:35:39,919 [    INFO] [5/50] sub-MS10/sub-MS10_ses-Peter-MS10-170319-180352-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:35:40,583 [    INFO] [6/50] sub-MS10/sub-MS10_ses-Peter-MS10-170320-212321-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:35:40,816 [    INFO] [7/50] sub-MS10/sub-MS10_ses-Peter-MS10-170317-153237-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:35:43,156 [    INFO] [8/50] sub-MS12/sub-MS12_ses-Peter-MS12-170713-093400-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:35:43,442 [    INFO] [9/50] sub-MS10/sub-MS10_ses-Peter-MS10-170313-122631-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:35:44,644 [    INFO] [10/50] sub-MS12/sub-MS12_ses-Peter-MS12-170720-093528-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:36:21,054 [    INFO] [11/50] sub-MS10/sub-MS10_ses-Peter-MS10-170307-154746-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:36:24,524 [    INFO] [12/50] sub-MS12/sub-MS12_ses-Peter-MS12-170718-101720-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:37:17,143 [    INFO] [13/50] sub-MS12/sub-MS12_ses-Peter-MS12-170723-141121-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:38:21,330 [    INFO] [14/50] sub-MS12/sub-MS12_ses-Peter-MS12-170714-122034-concat_behavior+ecephys.nwb: 1 issue
+2026-12-17 13:39:28,975 [    INFO] [15/50] sub-MS12/sub-MS12_ses-Peter-MS12-170716-172307-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:39:40,516 [    INFO] [16/50] sub-MS12/sub-MS12_ses-Peter-MS12-170719-095305-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:39:43,447 [    INFO] [17/50] sub-MS21/sub-MS21_ses-Peter-MS21-180623-170717-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:39:44,045 [    INFO] [18/50] sub-MS21/sub-MS21_ses-Peter-MS21-180720-110037-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:39:44,457 [    INFO] [19/50] sub-MS21/sub-MS21_ses-Peter-MS21-180724-144402-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:39:44,785 [    INFO] [20/50] sub-MS21/sub-MS21_ses-Peter-MS21-180621-141817-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:39:45,445 [    INFO] [21/50] sub-MS21/sub-MS21_ses-Peter-MS21-180802-120147-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:39:45,878 [    INFO] [22/50] sub-MS21/sub-MS21_ses-Peter-MS21-180711-112927-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:39:59,931 [    INFO] [23/50] sub-MS12/sub-MS12_ses-Peter-MS12-170717-111614-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:40:03,741 [    INFO] [24/50] sub-MS21/sub-MS21_ses-Peter-MS21-180730-120605-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:41:17,359 [    INFO] [25/50] sub-MS21/sub-MS21_ses-Peter-MS21-180627-143449-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:41:20,195 [    INFO] [26/50] sub-MS21/sub-MS21_ses-Peter-MS21-180622-174411_behavior+ecephys.nwb: OK
+2026-12-17 13:41:20,850 [    INFO] [27/50] sub-MS22/sub-MS22_ses-Peter-MS22-180625-162932-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:41:21,231 [    INFO] [28/50] sub-MS21/sub-MS21_ses-Peter-MS21-180803-142301-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:41:25,429 [    INFO] [29/50] sub-MS22/sub-MS22_ses-Peter-MS22-180622-115734-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:41:54,490 [    INFO] [30/50] sub-MS21/sub-MS21_ses-Peter-MS21-180625-153927-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:43:29,917 [    INFO] [31/50] sub-MS21/sub-MS21_ses-Peter-MS21-180628-155921-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:44:05,895 [    INFO] [32/50] sub-MS21/sub-MS21_ses-Peter-MS21-180712-103200-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:44:26,324 [    INFO] [33/50] sub-MS21/sub-MS21_ses-Peter-MS21-180719-155941-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:45:20,279 [    INFO] [34/50] sub-MS22/sub-MS22_ses-Peter-MS22-180628-120341-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:46:29,546 [    INFO] [35/50] sub-MS22/sub-MS22_ses-Peter-MS22-180720-110055-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:47:07,537 [    INFO] [36/50] sub-MS21/sub-MS21_ses-Peter-MS21-180629-110332-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:47:10,898 [    INFO] [37/50] sub-MS22/sub-MS22_ses-Peter-MS22-180627-114856-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:47:11,049 [    INFO] [38/50] sub-MS22/sub-MS22_ses-Peter-MS22-180623-170141-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:47:11,609 [    INFO] [39/50] sub-MS22/sub-MS22_ses-Peter-MS22-180712-102504-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:47:11,709 [    INFO] [40/50] sub-MS22/sub-MS22_ses-Peter-MS22-180724-144421-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:47:11,950 [    INFO] [41/50] sub-MS22/sub-MS22_ses-Peter-MS22-180621-131028-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:47:13,759 [    INFO] [42/50] sub-MS22/sub-MS22_ses-Peter-MS22-180626-110916-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:48:31,887 [    INFO] [43/50] sub-MS22/sub-MS22_ses-Peter-MS22-180629-110319-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:48:35,977 [    INFO] [44/50] sub-MS13/sub-MS13_ses-Peter-MS13-171127-133330-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:50:59,812 [    INFO] [45/50] sub-MS22/sub-MS22_ses-Peter-MS22-180711-112912-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:51:41,745 [    INFO] [46/50] sub-MS13/sub-MS13_ses-Peter-MS13-171130-121758-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:51:42,690 [    INFO] [47/50] sub-MS13/sub-MS13_ses-Peter-MS13-171201-130527-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:51:59,971 [    INFO] [48/50] sub-MS13/sub-MS13_ses-Peter-MS13-171128-113924-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:52:00,635 [    INFO] [49/50] sub-MS22/sub-MS22_ses-Peter-MS22-180719-122813-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:53:54,768 [    INFO] [50/50] sub-MS13/sub-MS13_ses-Peter-MS13-171129-105507-concat_behavior+ecephys.nwb: OK
+2026-12-17 13:53:55,865 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 51
+By severity:
+  WARNING: 1
+  INFO: 50
+By validator:
+  dandi: 50
+  nwbinspector: 1
+By standard:
+  DANDI-LAYOUT: 50
+  N/A: 1
+2026-12-17 13:53:55,865 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.17-13.35.26Z-4032.log
+2026-12-17 13:53:56,471 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.17-13.53.56Z-17782.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
